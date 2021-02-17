@@ -28,7 +28,7 @@ Bukatzeko, balio bat sartu behar dugu.
 
 Behin baldintza bat osatuta dugula, bilaketa burutu dezakegu edota baldintzak gehitzen jarraitu. Adibide bat: `KAE1` ligan, bigarren tandan estropada jokatuz gero, estropada irabazi dutenen zerrenda atera...
 
-<img width="653" alt="Captura de pantalla 2021-02-17 a las 23 17 42" src="https://user-images.githubusercontent.com/4135033/108275482-b6b00280-7176-11eb-9a32-2cd1283f4995.png">
+<img width="653" alt="Bilaketa adibidea." src="https://user-images.githubusercontent.com/4135033/108275482-b6b00280-7176-11eb-9a32-2cd1283f4995.png">
 
 `OR` logika erabiliz, beste adibide bat: Donostiarrak, KAE1 edota ETE ligatan irabazi dituen estropaden zerrenda atera...
 
@@ -37,7 +37,7 @@ Behin baldintza bat osatuta dugula, bilaketa burutu dezakegu edota baldintzak ge
 
 `+ Baldintza multzoa` sakatzen dugunean, erregela konplexuak eraiki ditzakegu eta adibide baten bidez errazago ulertu daiteke. Adibide honetan, `OR` logika eta balditza multzoak erabiliko ditugu: Donostiarra taldeak, `KAE1` edota `Euskotren` ligetan irabazi dituen estropadak zerrendatu...
 
-<img width="690" alt="Captura de pantalla 2021-02-17 a las 23 29 19" src="https://user-images.githubusercontent.com/4135033/108276371-017e4a00-7178-11eb-98d5-1ed9b8aa30ec.png">
+<img width="690" alt="Bilaketa adibidea." src="https://user-images.githubusercontent.com/4135033/108276371-017e4a00-7178-11eb-98d5-1ed9b8aa30ec.png">
 
 ## Emaitzak interpretatzen
 
